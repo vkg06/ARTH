@@ -1,0 +1,10 @@
+venv/
+.env
+__pycache__/
+.pytest_cache/
+node_modules/
+dist/
+vector_store/
+model_cache/
+*.pyc
+backend/app/evaluation/answer_results.json
