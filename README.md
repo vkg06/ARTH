@@ -2,7 +2,7 @@
 
 Answers customer questions from six FinBase policy PDFs, shows the sources used, and says so when the answer is not in the documents.
 
-**Live URL:** https://arth-ccw9.onrender.com
+**Live URL:** https://arth-ccw9.onrender.com/
 
 ## Architecture
 ```mermaid
