@@ -3,11 +3,7 @@ import { askQuestion } from "./api.js";
 import Message from "./components/Message.jsx";
 
 const SUGGESTIONS = [
-  "What is the minimum fixed deposit amount?",
-  "My UPI payment failed but money was debited. What now?",
-  "What are the personal loan foreclosure charges?",
-  "What do I need for Video KYC?",
-  "Does FinBase offer a 30-year home loan?",
+ 
 ];
 
 export default function App() {
